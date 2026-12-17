@@ -1,16 +1,22 @@
-/* 1 в 1 Wikipedia Vector 2022 + иллюстрации как в школьных учебниках */
+/* Impeccable Editorial Wiki — тёплый архивный стиль Википедии + школьный учебник */
+
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap");
 
 :root {
-  --mw-bg: #ffffff;
-  --mw-page-bg: #f8f9fa;
-  --mw-border: #a2a9b1;
-  --mw-border-light: #eaecf0;
-  --mw-text: #202122;
-  --mw-muted: #54595d;
-  --mw-link: #3366cc;
-  --mw-link-hover: #447ff5;
-  --mw-infobox-bg: #f8f9fa;
-  --mw-infobox-head: #eaecf0;
+  --bg: #f6f4ef;
+  --paper: #ffffff;
+  --paper-soft: #faf9f6;
+  --border: #ddd8ce;
+  --border-strong: #c4bdb0;
+  --text: #1c1b18;
+  --text-soft: #3a3731;
+  --muted: #6e695f;
+  --link: #0b57d0;
+  --link-hover: #0842a0;
+  --accent-amber: #c2410c;
+  --accent-teal: #0f766e;
+  --shadow-sm: 0 1px 3px rgba(28, 27, 24, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 27, 24, 0.06);
 }
 
 * {
@@ -23,65 +29,67 @@ html {
 
 body {
   margin: 0;
-  background: var(--mw-bg);
-  color: var(--mw-text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
-  font-size: 15px;
-  line-height: 1.65;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
 }
 
 .hidden {
   display: none !important;
 }
 
-/* Шапка Википедии */
+/* Шапка в стиле дорогой энциклопедии */
 .mw-header {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: #ffffff;
-  border-bottom: 1px solid #c8ccd1;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
 }
 
 .mw-header-inner {
-  max-width: 1520px;
+  max-width: 1500px;
   margin: 0 auto;
-  padding: 8px 20px;
+  padding: 10px 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 18px;
 }
 
 .mw-brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .mw-icon-btn {
   display: none;
-  background: #fff;
-  border: 1px solid #c8ccd1;
-  border-radius: 2px;
-  padding: 4px 8px;
+  background: var(--paper);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 5px 9px;
   font-size: 16px;
   cursor: pointer;
 }
 
 .mw-logo-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #f8f9fa;
-  border: 1px solid #a2a9b1;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #1c1b18;
+  color: #f6f4ef;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 19px;
-  font-weight: 700;
-  color: #202122;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  box-shadow: var(--shadow-sm);
 }
 
 .mw-logo-text {
@@ -91,80 +99,86 @@ body {
 }
 
 .mw-logo-title {
-  font-family: "Linux Libertine", Georgia, "Times New Roman", serif;
-  font-size: 16px;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #000;
+  font-size: 13.5px;
+  letter-spacing: 0.08em;
+  color: var(--text);
 }
 
 .mw-logo-sub {
-  font-size: 11px;
-  color: var(--mw-muted);
+  font-size: 11.5px;
+  color: var(--muted);
 }
 
 .mw-search-wrap {
   flex: 1;
-  max-width: 440px;
+  max-width: 420px;
 }
 
 .mw-search-input {
   width: 100%;
-  padding: 6px 10px;
+  padding: 7px 13px;
   font-size: 13.5px;
-  border: 1px solid #a2a9b1;
-  border-radius: 2px;
-  background: #ffffff;
-  color: var(--mw-text);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--paper-soft);
+  color: var(--text);
   outline: none;
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
 }
 
 .mw-search-input:focus {
-  border-color: var(--mw-link);
-  box-shadow: inset 0 0 0 1px var(--mw-link);
+  background: var(--paper);
+  border-color: var(--link);
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.1);
 }
 
 .mw-tools {
   display: flex;
-  gap: 6px;
+  gap: 8px;
 }
 
 .mw-tool-btn {
-  background: #f8f9fa;
-  color: var(--mw-text);
-  border: 1px solid #a2a9b1;
-  border-radius: 2px;
-  padding: 5px 10px;
+  background: var(--paper);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  padding: 6px 12px;
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
+  transition: background 0.14s, border-color 0.14s;
 }
 
 .mw-tool-btn:hover {
-  background: #ffffff;
-  border-color: #72777d;
+  background: var(--paper-soft);
+  border-color: #8c8577;
 }
 
-/* Основная сетка страницы */
+/* Основной контейнер */
 .mw-page-container {
-  max-width: 1520px;
+  max-width: 1500px;
   margin: 0 auto;
   display: flex;
   align-items: flex-start;
-  padding: 18px 20px 60px;
+  padding: 22px 24px 70px;
   gap: 28px;
 }
 
-/* Левое оглавление (как Vector 2022) */
+/* Левое содержание */
 .mw-sidebar {
-  width: 260px;
+  width: 270px;
   flex-shrink: 0;
   position: sticky;
-  top: 66px;
-  max-height: calc(100vh - 82px);
+  top: 74px;
+  max-height: calc(100vh - 94px);
   overflow-y: auto;
-  padding-right: 10px;
-  font-size: 13px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 12px;
+  box-shadow: var(--shadow-sm);
+  font-size: 12.8px;
 }
 
 .mw-toc-header {
@@ -172,16 +186,18 @@ body {
   align-items: center;
   justify-content: space-between;
   font-weight: 700;
-  color: #202122;
-  padding-bottom: 8px;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  padding: 0 6px 10px;
   margin-bottom: 8px;
-  border-bottom: 1px solid var(--mw-border-light);
+  border-bottom: 1px solid var(--border);
 }
 
 .mw-meta-stats {
-  font-weight: 400;
-  font-size: 11.5px;
-  color: var(--mw-muted);
+  font-weight: 600;
+  color: var(--accent-teal);
 }
 
 .mw-toc-list {
@@ -192,147 +208,140 @@ body {
 
 .mw-toc-item {
   display: block;
-  color: var(--mw-link);
+  color: var(--text-soft);
   text-decoration: none;
-  padding: 3px 6px;
-  border-radius: 2px;
+  padding: 4px 8px;
+  border-radius: 6px;
   line-height: 1.35;
+  transition: background 0.12s, color 0.12s;
 }
 
 .mw-toc-item:hover {
-  text-decoration: underline;
-  color: var(--mw-link-hover);
+  background: var(--paper-soft);
+  color: var(--link);
 }
 
 .mw-toc-h2 {
-  font-weight: 600;
-  margin-top: 5px;
+  font-weight: 650;
+  color: var(--text);
+  margin-top: 6px;
 }
 
 .mw-toc-h3 {
   padding-left: 18px;
   font-size: 12.2px;
+  color: var(--muted);
 }
 
-/* Полотно статьи */
+/* Лист статьи */
 .mw-content-wrap {
   flex: 1;
   min-width: 0;
-  max-width: 980px;
+  max-width: 1000px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 26px 40px 56px;
+  box-shadow: var(--shadow-md);
 }
 
 .mw-article-tabs {
   display: flex;
   align-items: center;
-  gap: 16px;
-  border-bottom: 1px solid #a2a9b1;
-  padding-bottom: 6px;
-  margin-bottom: 14px;
+  gap: 18px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
   font-size: 13px;
 }
 
 .mw-tab.active {
   font-weight: 700;
-  color: #000;
-  border-bottom: 2px solid #000;
-  padding-bottom: 6px;
-  margin-bottom: -7px;
+  color: var(--text);
+  border-bottom: 2px solid var(--accent-amber);
+  padding-bottom: 10px;
+  margin-bottom: -11px;
 }
 
 .mw-tab-muted {
-  color: var(--mw-link);
+  color: var(--muted);
   cursor: default;
 }
 
 .mw-tab-right {
   margin-left: auto;
   font-size: 12px;
-  color: var(--mw-muted);
+  color: var(--muted);
 }
 
 .mw-body-content h1 {
-  margin: 0 0 4px;
-  font-family: "Linux Libertine", Georgia, "Times New Roman", serif;
-  font-size: 2.05em;
+  margin: 0 0 6px;
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-size: 2.6em;
   font-weight: 400;
-  line-height: 1.25;
-  color: #000;
-  border-bottom: 1px solid #a2a9b1;
-  padding-bottom: 4px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #111;
 }
 
 .mw-tagline {
-  font-size: 12.5px;
-  color: var(--mw-muted);
-  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--muted);
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
 }
 
-/* Инфобокс Википедии справа */
+/* Инфобокс справа */
 .mw-infobox {
   float: right;
   clear: right;
-  width: 280px;
-  margin: 0 0 16px 22px;
-  background: var(--mw-infobox-bg);
-  border: 1px solid var(--mw-border);
-  padding: 4px;
+  width: 286px;
+  margin: 0 0 18px 26px;
+  background: var(--paper-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  overflow: hidden;
   font-size: 12.8px;
   line-height: 1.45;
+  box-shadow: var(--shadow-sm);
 }
 
 .mw-infobox-title {
-  background: #dce6f1;
-  color: #000;
+  background: #1c1b18;
+  color: #f6f4ef;
   font-weight: 700;
   text-align: center;
-  padding: 6px 8px;
-  font-size: 13.5px;
-}
-
-.mw-infobox-img-wrap {
-  text-align: center;
-  padding: 6px 4px 4px;
-}
-
-.mw-infobox-img-wrap img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-  border: 1px solid #c8ccd1;
-}
-
-.mw-infobox-cap {
-  font-size: 11.5px;
-  color: var(--mw-muted);
-  margin-top: 4px;
+  padding: 9px 12px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
 }
 
 .mw-infobox table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 4px;
 }
 
 .mw-infobox th {
   text-align: left;
   vertical-align: top;
-  padding: 5px 6px;
+  padding: 7px 10px;
   width: 40%;
-  color: #202122;
-  font-weight: 700;
-  border-top: 1px solid #eaecf0;
+  color: var(--muted);
+  font-weight: 600;
+  border-top: 1px solid var(--border);
 }
 
 .mw-infobox td {
-  padding: 5px 6px;
-  color: #202122;
-  border-top: 1px solid #eaecf0;
+  padding: 7px 10px;
+  color: var(--text);
+  font-weight: 500;
+  border-top: 1px solid var(--border);
 }
 
-/* Сворачиваемые разделы H2 и H3 в стиле Википедии */
+/* Сворачиваемые разделы */
 .mw-section {
-  margin-top: 22px;
+  margin-top: 28px;
   clear: both;
 }
 
@@ -340,31 +349,32 @@ body {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  border-bottom: 1px solid var(--mw-border);
-  margin-bottom: 10px;
-  padding-bottom: 3px;
+  border-bottom: 1.5px solid var(--border);
+  margin-bottom: 12px;
+  padding-bottom: 5px;
 }
 
 .mw-h2-row h2 {
   margin: 0;
-  font-family: "Linux Libertine", Georgia, "Times New Roman", serif;
-  font-size: 1.55em;
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-size: 1.85em;
   font-weight: 400;
-  color: #000;
+  color: #111;
 }
 
 .mw-edit-bracket {
-  font-size: 12.5px;
-  color: var(--mw-muted);
+  font-size: 12px;
+  color: var(--muted);
   white-space: nowrap;
-  margin-left: 10px;
+  margin-left: 12px;
 }
 
 .mw-collapse-link {
   background: none;
   border: none;
-  color: var(--mw-link);
+  color: var(--link);
   font-size: 12.5px;
+  font-weight: 500;
   cursor: pointer;
   padding: 0;
   font-family: inherit;
@@ -372,6 +382,7 @@ body {
 
 .mw-collapse-link:hover {
   text-decoration: underline;
+  color: var(--link-hover);
 }
 
 .mw-section.is-collapsed .mw-section-body {
@@ -379,65 +390,67 @@ body {
 }
 
 .mw-sub {
-  margin-top: 14px;
+  margin-top: 18px;
 }
 
 .mw-h3-row {
   display: flex;
   align-items: baseline;
   gap: 8px;
-  margin-bottom: 6px;
+  margin-bottom: 7px;
 }
 
 .mw-h3-row h3 {
   margin: 0;
-  font-size: 1.15em;
+  font-size: 1.12em;
   font-weight: 700;
-  color: #000;
+  color: #1c1b18;
 }
 
 .mw-sub.is-collapsed .mw-sub-body {
   display: none;
 }
 
-/* Картинки как в школьных учебниках (обтекание текстом слева/справа + рамка + Рис. N) */
+/* Иллюстрации в стиле школьных учебников */
 .textbook-fig {
-  width: 265px;
-  background: #f8f9fa;
-  border: 1px solid #c8ccd1;
-  padding: 5px;
-  margin: 4px 0 12px;
+  width: 270px;
+  background: var(--paper-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 6px;
+  margin: 4px 0 14px;
   font-size: 12px;
-  line-height: 1.38;
-  color: #202122;
+  line-height: 1.4;
+  color: var(--text-soft);
+  box-shadow: var(--shadow-sm);
 }
 
 .textbook-fig.fig-right {
   float: right;
   clear: right;
-  margin-left: 20px;
+  margin-left: 22px;
 }
 
 .textbook-fig.fig-left {
   float: left;
   clear: left;
-  margin-right: 20px;
+  margin-right: 22px;
 }
 
 .textbook-fig img {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #eaecf0;
+  border-radius: 5px;
 }
 
 .textbook-fig figcaption {
-  padding: 5px 3px 2px;
-  color: #3a3f44;
+  padding: 7px 4px 2px;
+  color: var(--muted);
 }
 
 .textbook-fig figcaption strong {
-  color: #000;
+  color: var(--text);
 }
 
 .clearfix::after {
@@ -447,76 +460,82 @@ body {
 }
 
 .mw-body-content p {
-  margin: 8px 0 10px;
-  text-align: left;
+  margin: 9px 0 12px;
+  color: var(--text-soft);
+}
+
+.mw-body-content strong {
+  color: var(--text);
 }
 
 .mw-body-content blockquote {
-  margin: 12px 0;
-  padding: 8px 14px;
-  border-left: 3px solid #a2a9b1;
-  background: #f8f9fa;
-  color: #202122;
+  margin: 14px 0;
+  padding: 11px 16px;
+  border-left: 3px solid var(--accent-amber);
+  background: #fdf8f3;
+  border-radius: 0 8px 8px 0;
+  color: var(--text);
 }
 
 .mw-body-content ul,
 .mw-body-content ol {
-  padding-left: 24px;
-  margin: 6px 0 10px;
+  padding-left: 22px;
+  margin: 8px 0 12px;
 }
 
 .mw-body-content li {
-  margin: 4px 0;
+  margin: 5px 0;
+  color: var(--text-soft);
 }
 
 .mw-back-top {
   position: fixed;
-  right: 20px;
-  bottom: 20px;
-  width: 38px;
-  height: 38px;
-  border-radius: 2px;
-  border: 1px solid #a2a9b1;
-  background: #f8f9fa;
-  color: #202122;
-  font-size: 16px;
+  right: 24px;
+  bottom: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--paper);
+  color: var(--text);
+  font-size: 17px;
   font-weight: 700;
   cursor: pointer;
+  box-shadow: var(--shadow-md);
 }
 
 .mw-back-top:hover {
-  background: #ffffff;
+  background: var(--paper-soft);
 }
 
 .mw-loading {
-  padding: 36px 0;
-  color: var(--mw-muted);
+  padding: 40px 0;
+  color: var(--muted);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 960px) {
   .mw-icon-btn {
     display: inline-block;
   }
   .mw-sidebar {
     position: fixed;
-    left: 0;
-    top: 52px;
-    bottom: 0;
-    background: #ffffff;
-    border-right: 1px solid #c8ccd1;
-    padding: 14px;
+    left: 12px;
+    top: 66px;
     z-index: 95;
-    transform: translateX(-100%);
+    transform: translateX(-120%);
     transition: transform 0.2s ease;
   }
   .mw-sidebar.open {
     transform: translateX(0);
+  }
+  .mw-content-wrap {
+    padding: 18px 18px 40px;
   }
   .mw-infobox,
   .textbook-fig.fig-right,
   .textbook-fig.fig-left {
     float: none;
     width: 100%;
-    margin: 10px 0;
+    margin: 12px 0;
   }
 }
