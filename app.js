@@ -521,6 +521,11 @@
         }
       } catch {}
 
+      if (!mdText && typeof window.__STATIC_LORE_MD__ === "string") {
+        mdText = window.__STATIC_LORE_MD__;
+        sizeBytes = new Blob([mdText]).size;
+      }
+
       if (!mdText) {
         const staticResp = await fetch("lore.md", { cache: "no-store" });
         if (!staticResp.ok) throw new Error("Не найден ни /api/lore, ни lore.md");
