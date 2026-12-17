@@ -557,6 +557,7 @@ body {
   .textbook-fig.fig-left {
     float: none;
     width: 100%;
-    margin: 12px 0;
+    max-width: 300px;
+    margin: 14px auto;
   }
 }
