@@ -44,9 +44,14 @@
       caption: "Центр развития Aperture Science. Испытательные камеры."
     },
     {
-      match: /^ГЛАВА VI:|ТАЙНА СВОДА\s*\(/i,
+      match: /^ГЛАВА VI:|ТАЙНА ХРАНИЛИЩА\s*\(/i,
       url: "img/QuarantineZone/QuarantineZone.webp",
-      caption: "Карантинная зона Сити-17. Свод."
+      caption: "Карантинная зона Сити-17."
+    },
+    {
+      match: /^Тайна Хранилища:\s*Аликс Вэнс/i,
+      url: "img/QuarantineZone/A3_distillery_vault.webp",
+      caption: "Хранилище (The Vault) в небе над Сити-17."
     },
     {
       match: /Возвращение Гордона Фримена|ПЛАМЯ ВОССТАНИЯ|Half-Life 2$/i,
