@@ -552,12 +552,19 @@ body {
   .mw-content-wrap {
     padding: 18px 18px 40px;
   }
+  .textbook-fig.fig-right,
+  .textbook-fig.fig-left {
+    max-width: 230px;
+  }
+}
+
+@media (max-width: 560px) {
   .mw-infobox,
   .textbook-fig.fig-right,
   .textbook-fig.fig-left {
     float: none;
     width: 100%;
-    max-width: 440px;
+    max-width: 300px;
     margin: 14px auto;
   }
 }
