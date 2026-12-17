@@ -539,5 +539,51 @@
     }
   }
 
+  function setupLightbox() {
+    const overlay = document.createElement("div");
+    overlay.className = "img-lightbox";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+
+    const closeBtn = document.createElement("button");
+    closeBtn.className = "img-lightbox-close";
+    closeBtn.type = "button";
+    closeBtn.setAttribute("aria-label", "Закрыть");
+    closeBtn.textContent = "×";
+
+    const fullImg = document.createElement("img");
+    const caption = document.createElement("div");
+    caption.className = "img-lightbox-caption";
+
+    overlay.append(closeBtn, fullImg, caption);
+    document.body.appendChild(overlay);
+
+    const close = () => overlay.classList.remove("open");
+
+    docRoot.addEventListener("click", (e) => {
+      const img = e.target.closest(".textbook-fig img");
+      if (!img) return;
+      fullImg.src = img.currentSrc || img.src;
+      fullImg.alt = img.alt || "";
+      const fig = img.closest(".textbook-fig");
+      const cap = fig ? fig.querySelector("figcaption") : null;
+      caption.textContent = cap ? cap.textContent : "";
+      overlay.classList.add("open");
+    });
+
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay || e.target === closeBtn || e.target === fullImg) {
+        close();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("open")) {
+        close();
+      }
+    });
+  }
+
+  setupLightbox();
   init();
 })();
