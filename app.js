@@ -158,7 +158,7 @@
     { era: /ГЛАВА I|Aperture Science: От занавесок/i, match: /1980-е|лунные камни/i, url: "img/Cave Johnson/Cave_johnson_80s.webp", caption: "Кейв Джонсон на пороге болезни (1980-е гг.)." },
     { era: /ГЛАВА I|Aperture Science: От занавесок/i, match: /Кэролайн/i, url: "img/Cave Johnson/Cave_and_caroline_70s.webp", caption: "Кейв Джонсон и Кэролайн." },
     { era: /ГЛАВА I|Black Mesa Research/i, match: /Брин/i, url: "img/Breen/Breen.webp", caption: "Администратор комплекса Уоллес Брин." },
-    { era: /ГЛАВА II|СПЯЩАЯ ЧЕМПИОНКА/i, match: /Мел/i, url: "img/Mel/PSM_Mel.webp", caption: "Олимпийская чемпионка Мел (1952 год)." },
+    { era: /ГЛАВА II|СПЯЩАЯ ЧЕМПИОНКА/i, match: /Мел/i, url: "img/Mel/PSM_Mel.webp", caption: "Олимпийская чемпионка Мел." },
 
     // Глава III (Катастрофа в Black Mesa и пробуждение GLaDOS)
     { era: /ГЛАВА III|Катастрофа в Нью-Мексико/i, match: /Гордон\s+Фримен/i, url: "img/Gordon Freeman/Gordon_blackmesa.webp", caption: "Гордон Фримен в костюме HEV Mark IV (Black Mesa)." },
