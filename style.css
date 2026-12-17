@@ -574,6 +574,14 @@ body {
   cursor: zoom-in;
 }
 
+.mw-article [id],
+.mw-article h1,
+.mw-article h2,
+.mw-article h3,
+.mw-article h4 {
+  scroll-margin-top: 76px;
+}
+
 .img-lightbox {
   position: fixed;
   inset: 0;
