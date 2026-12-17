@@ -38,6 +38,11 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #afa696;
 }
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
 .mw-sidebar {
   scrollbar-width: thin;
   scrollbar-color: #d0c9bc transparent;
