@@ -43,10 +43,6 @@
   width: 0;
   height: 0;
 }
-.mw-sidebar {
-  scrollbar-width: thin;
-  scrollbar-color: #d0c9bc transparent;
-}
 
 html {
   scroll-behavior: smooth;
