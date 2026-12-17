@@ -1,6 +1,6 @@
-/* Impeccable Editorial Wiki — тёплый архивный стиль Википедии + школьный учебник */
+/* Impeccable Editorial Wiki — единая кириллица+латиница и кастомный скроллбар */
 
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 :root {
   --bg: #f6f4ef;
@@ -21,6 +21,26 @@
 
 * {
   box-sizing: border-box;
+}
+
+/* Кастомный тонкий скроллбар под тёплую бумагу */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d0c9bc;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #afa696;
+}
+.mw-sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: #d0c9bc transparent;
 }
 
 html {
@@ -276,11 +296,11 @@ body {
 
 .mw-body-content h1 {
   margin: 0 0 6px;
-  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
-  font-size: 2.6em;
-  font-weight: 400;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 2.05em;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   color: #111;
 }
 
@@ -356,9 +376,10 @@ body {
 
 .mw-h2-row h2 {
   margin: 0;
-  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
-  font-size: 1.85em;
-  font-weight: 400;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1.42em;
+  font-weight: 700;
+  letter-spacing: -0.015em;
   color: #111;
 }
 
