@@ -594,6 +594,89 @@
     });
   }
 
+  function setupFeedbackModal() {
+    const feedbackBtn = document.getElementById("feedbackBtn");
+    if (!feedbackBtn) return;
+
+    const modal = document.createElement("div");
+    modal.className = "feedback-modal";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.innerHTML = `
+      <div class="feedback-card">
+        <button type="button" class="feedback-close" aria-label="Закрыть">×</button>
+        <h3 class="feedback-title">Оставить отзыв</h3>
+        <p class="feedback-sub">Без регистрации — сообщение уйдёт напрямую автору на почту.</p>
+        <form class="feedback-form">
+          <input type="text" name="nick" class="feedback-input" placeholder="Ваш ник" maxlength="60" required />
+          <textarea name="message" class="feedback-textarea" placeholder="Ваш отзыв, замечание или идея..." maxlength="2000" required></textarea>
+          <button type="submit" class="feedback-submit">Отправить</button>
+          <div class="feedback-status" aria-live="polite"></div>
+        </form>
+      </div>
+    `;
+    document.body.appendChild(modal);
+
+    const closeBtn = modal.querySelector(".feedback-close");
+    const form = modal.querySelector(".feedback-form");
+    const submitBtn = modal.querySelector(".feedback-submit");
+    const statusEl = modal.querySelector(".feedback-status");
+
+    const close = () => modal.classList.remove("open");
+
+    feedbackBtn.addEventListener("click", () => {
+      statusEl.textContent = "";
+      statusEl.classList.remove("error");
+      modal.classList.add("open");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal || e.target === closeBtn) close();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("open")) close();
+    });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nick = form.nick.value.trim();
+      const message = form.message.value.trim();
+      if (!nick || !message) return;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Отправка...";
+      statusEl.textContent = "";
+      statusEl.classList.remove("error");
+
+      try {
+        const resp = await fetch("https://formsubmit.co/ajax/zycwim0@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({
+            _subject: `Отзыв на Библиотеку Алеф от ${nick}`,
+            Ник: nick,
+            Сообщение: message
+          })
+        });
+        if (!resp.ok) throw new Error("Сервер отклонил запрос");
+        form.reset();
+        statusEl.textContent = "Отзыв отправлен, спасибо!";
+        setTimeout(close, 1200);
+      } catch {
+        statusEl.textContent = "Не удалось отправить. Попробуйте чуть позже.";
+        statusEl.classList.add("error");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Отправить";
+      }
+    });
+  }
+
   setupLightbox();
+  setupFeedbackModal();
   init();
 })();
