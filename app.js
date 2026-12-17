@@ -441,7 +441,6 @@
               cCap.innerHTML = `<strong>Рис. ${figCounter.count}.</strong> ${cm.caption}`;
               cFig.append(cImg, cCap);
               targetBody.appendChild(cFig);
-              break;
             }
           }
         }
