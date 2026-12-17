@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Книга Судеб: Хроники Aperture Science и Black Mesa — Википедия Нанимателей</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header class="mw-header">
+    <div class="mw-header-inner">
+      <div class="mw-brand">
+        <button id="menuToggleBtn" class="mw-icon-btn" title="Содержание">☰</button>
+        <div class="mw-logo-mark">Ω</div>
+        <div class="mw-logo-text">
+          <span class="mw-logo-title">БИБЛИОТЕКА АЛЕФ</span>
+          <span class="mw-logo-sub">Свободный архив Нанимателей</span>
+        </div>
+      </div>
+
+      <div class="mw-search-wrap">
+        <input type="search" id="searchInput" class="mw-search-input" placeholder="Искать в статье..." />
+      </div>
+
+      <div class="mw-tools">
+        <button id="expandAllBtn" class="mw-tool-btn">Развернуть все</button>
+        <button id="collapseAllBtn" class="mw-tool-btn">Свернуть все</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mw-page-container">
+    <aside id="sidebar" class="mw-sidebar">
+      <div class="mw-toc-header">
+        <span>Содержание</span>
+        <span id="metaStats" class="mw-meta-stats"></span>
+      </div>
+      <nav id="tocList" class="mw-toc-list"></nav>
+    </aside>
+
+    <main class="mw-content-wrap">
+      <div class="mw-article-tabs">
+        <span class="mw-tab active">Статья</span>
+        <span class="mw-tab-muted">Обсуждение (засекречено)</span>
+        <span class="mw-tab-right">Читать · Править по F5</span>
+      </div>
+
+      <article id="docRoot" class="mw-body-content">
+        <div class="mw-loading">Загрузка статьи из архива...</div>
+      </article>
+    </main>
+  </div>
+
+  <button id="backToTopBtn" class="mw-back-top hidden" title="К началу страницы">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
