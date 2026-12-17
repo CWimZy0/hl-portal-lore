@@ -354,12 +354,16 @@
         tocLink.className = "mw-toc-item mw-toc-h2";
         tocLink.href = `#${id}`;
         tocLink.textContent = node.textContent;
-        tocLink.addEventListener("click", () => {
+        tocLink.addEventListener("click", (e) => {
+          e.preventDefault();
           section.classList.remove("is-collapsed");
           btn.textContent = "свернуть";
           collapsedSet.delete(id);
           saveCollapsed();
           if (window.innerWidth <= 900) sidebar.classList.remove("open");
+          const y = section.getBoundingClientRect().top + window.scrollY - 90;
+          window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+          history.replaceState(null, "", `#${id}`);
         });
         tocList.appendChild(tocLink);
         continue;
@@ -413,13 +417,17 @@
         tocLink.className = "mw-toc-item mw-toc-h3";
         tocLink.href = `#${id}`;
         tocLink.textContent = node.textContent;
-        tocLink.addEventListener("click", () => {
+        tocLink.addEventListener("click", (e) => {
+          e.preventDefault();
           currentSection.classList.remove("is-collapsed");
           sub.classList.remove("is-collapsed");
           collapsedSet.delete(currentSection.id);
           collapsedSet.delete(id);
           saveCollapsed();
           if (window.innerWidth <= 900) sidebar.classList.remove("open");
+          const y = sub.getBoundingClientRect().top + window.scrollY - 90;
+          window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+          history.replaceState(null, "", `#${id}`);
         });
         tocList.appendChild(tocLink);
         continue;
