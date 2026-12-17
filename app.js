@@ -158,7 +158,7 @@
     { era: /ГЛАВА I|Aperture Science: От занавесок/i, match: /1980-е|лунные камни/i, url: "img/Cave Johnson/Cave_johnson_80s.webp", caption: "Кейв Джонсон на пороге болезни (1980-е гг.)." },
     { era: /ГЛАВА I|Aperture Science: От занавесок/i, match: /Кэролайн/i, url: "img/Cave Johnson/Cave_and_caroline_70s.webp", caption: "Кейв Джонсон и Кэролайн." },
     { era: /ГЛАВА I|Black Mesa Research/i, match: /Брин/i, url: "img/Breen/Breen.webp", caption: "Администратор комплекса Уоллес Брин." },
-    { era: /ГЛАВА II|СПЯЩАЯ ЧЕМПИОНКА/i, match: /Мел/i, url: "img/Mel/Mel_P2beta.webp", caption: "Олимпийская чемпионка Мел (1952 год)." },
+    { era: /ГЛАВА II|СПЯЩАЯ ЧЕМПИОНКА/i, match: /Мел/i, url: "img/Mel/PSM_Mel.webp", caption: "Олимпийская чемпионка Мел (1952 год)." },
 
     // Глава III (Катастрофа в Black Mesa и пробуждение GLaDOS)
     { era: /ГЛАВА III|Катастрофа в Нью-Мексико/i, match: /Гордон\s+Фримен/i, url: "img/Gordon Freeman/Gordon_blackmesa.webp", caption: "Гордон Фримен в костюме HEV Mark IV (Black Mesa)." },
@@ -177,7 +177,7 @@
     { era: /ГЛАВА V|Пробуждение Челл/i, match: /Челл/i, url: "img/Chell/Chell_P1.webp", caption: "Испытуемая Челл в первом цикле испытаний." },
     { era: /ГЛАВА V|Стирлинг|Revolution/i, match: /Стирлинг/i, url: "img/Portal Revolution/Stirling.jpg", caption: "Сфера Стирлинг." },
     { era: /ГЛАВА V|Стирлинг|Revolution/i, match: /Эмили/i, url: "img/Portal Revolution/Emilia.webp", caption: "Эмилия Конли." },
-    { era: /ГЛАВА V|Пробуждение Мел/i, match: /Мел/i, url: "img/Mel/PSM_Mel.webp", caption: "Мел после выхода из стазиса." },
+    { era: /ГЛАВА V|Пробуждение Мел/i, match: /Мел/i, url: "img/Mel/Mel_P2beta.webp", caption: "Мел после выхода из стазиса." },
     { era: /ГЛАВА V|Пробуждение Мел/i, match: /Вёрджил|Верджил/i, url: "img/Vergil/Vergil.webp", caption: "Ядро Вёрджил." },
     { era: /ГЛАВА V|Пробуждение Мел/i, match: /AEGIS/i, url: "img/AEGIS/AEGIS_СВОРА.jpg", caption: "Защитная система AEGIS." },
 
