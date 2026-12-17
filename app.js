@@ -650,19 +650,21 @@
       statusEl.classList.remove("error");
 
       try {
-        const resp = await fetch("https://formsubmit.co/ajax/zycwim0@gmail.com", {
+        const resp = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
             "Accept": "application/json"
           },
           body: JSON.stringify({
-            _subject: `Отзыв на Библиотеку Алеф от ${nick}`,
-            Ник: nick,
-            Сообщение: message
+            access_key: "6c39433c-2dd7-4c0b-9c39-764d8fb6ec68",
+            subject: `Отзыв на Библиотеку Алеф от ${nick}`,
+            from_name: nick,
+            message: message
           })
         });
-        if (!resp.ok) throw new Error("Сервер отклонил запрос");
+        const data = await resp.json();
+        if (!resp.ok || !data.success) throw new Error(data.message || "Сервер отклонил запрос");
         form.reset();
         statusEl.textContent = "Отзыв отправлен, спасибо!";
         setTimeout(close, 1200);
