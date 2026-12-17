@@ -202,6 +202,7 @@
     { era: /ГЛАВА X|ВЕЧНОСТЬ В ТИШИНЕ/i, match: /Атлас|Пи-Боди/i, url: "img/Atlas_Pbody/Atlas_P-body.webp", caption: "Кооперативные единицы Атлас и Пи-Боди." },
 
     // Глава XI (Мультивселенная и спин-оффы)
+    { era: /.*/i, match: /Найджел|Nigel|Гелев(ой|ая)\s+пушк/i, url: "img/nigel.jpg", caption: "Модуль Найджел и сектор Гелевой пушки." },
     { era: /ГЛАВА XI|F-Stop/i, match: /Бетти|Betty/i, url: "img/betty/Portal2_betty.webp", caption: "Проводник ветви F-Stop — Бетти." },
     { era: /ГЛАВА XI|Desk Job/i, match: /Грейди|Grady/i, url: "img/Grady/ADJ_Grady.webp", caption: "Инструктор Грейди (ветвь Desk Job)." },
     { era: /ГЛАВА XI|Desk Job/i, match: /Кейв|каменн/i, url: "img/Cave Johnson/ADJ_Cave_Clay.webp", caption: "Монументальный Кейв Джонсон." },
