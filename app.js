@@ -135,14 +135,6 @@
     box.className = "mw-infobox";
     box.innerHTML = `
       <div class="mw-infobox-title">Архив Нанимателей</div>
-      <div class="mw-infobox-img-wrap">
-        <img
-          src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_hero.jpg"
-          alt="Aperture Science & Black Mesa"
-          onerror="this.style.display='none'"
-        />
-        <div class="mw-infobox-cap">Надбиблиотечный реестр ветвей</div>
-      </div>
       <table>
         <tr><th>Статус</th><td>Сводная хроника</td></tr>
         <tr><th>Куратор</th><td>Агент G-Man</td></tr>
