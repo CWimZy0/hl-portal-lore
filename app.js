@@ -208,9 +208,9 @@
     // Глава XI (Мультивселенная и спин-оффы)
     { era: /.*/i, match: /Найджел|Nigel|Гелев(ой|ая)\s+пушк/i, url: "img/nigel.jpg", caption: "Модуль Найджел." },
     { era: /ГЛАВА XI|F-Stop/i, match: /Бетти|Betty/i, url: "img/betty/Portal2_betty.webp", caption: "Проводник ветви F-Stop — Бетти." },
-    { era: /Объектив|F-Stop/i, match: /Черновики Кейва, Мел и Бетти/i, url: "img/Mel/Mel_P2beta.webp", caption: "Мел (ветвь F-Stop)." },
+    { era: /ГЛАВА XI/i, match: /Черновики Кейва, Мел и Бетти/i, url: "img/Mel/Mel_P2beta.webp", caption: "Мел (ветвь F-Stop)." },
     { era: /ГЛАВА XI|Desk Job/i, match: /Грейди|Grady/i, url: "img/Grady/ADJ_Grady.webp", caption: "Инструктор Грейди (ветвь Desk Job)." },
-    { era: /бытовой деградации|Смежные ветви/i, match: /Ветвь Головы Кейва и турелей-унитазов/i, url: "img/Cave Johnson/ADJ_Cave_Clay.webp", caption: "Голова Кейва Джонсона (ветвь Desk Job)." },
+    { era: /ГЛАВА XI/i, match: /Ветвь Головы Кейва и турелей-унитазов/i, url: "img/Cave Johnson/ADJ_Cave_Clay.webp", caption: "Голова Кейва Джонсона (ветвь Desk Job)." },
     { era: /ГЛАВА XI|The Lab/i, match: /Бенди|Bendy/i, url: "img/Bendy/Bendy.webp", caption: "Обитатели карманных вселенных — Бенди." },
     { era: /ГЛАВА XI|Hand Lab/i, match: /Рукопожат|Ядро|Frank/i, url: "img/HandLab/Friendly_Frank_avatar.webp", caption: "Ядра калибровки (Hand Lab)." },
 
