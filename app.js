@@ -212,7 +212,10 @@
     { era: /ГЛАВА XI|Desk Job/i, match: /Грейди|Grady/i, url: "img/Grady/ADJ_Grady.webp", caption: "Инструктор Грейди (ветвь Desk Job)." },
     { era: /ГЛАВА XI/i, match: /Ветвь Головы Кейва и турелей-унитазов/i, url: "img/Cave Johnson/ADJ_Cave_Clay.webp", caption: "Голова Кейва Джонсона (ветвь Desk Job)." },
     { era: /ГЛАВА XI|The Lab/i, match: /Бенди|Bendy/i, url: "img/Bendy/Bendy.webp", caption: "Обитатели карманных вселенных — Бенди." },
-    { era: /ГЛАВА XI|Hand Lab/i, match: /Рукопожат|Ядро|Frank/i, url: "img/HandLab/Friendly_Frank_avatar.webp", caption: "Ядра калибровки (Hand Lab)." },
+    { era: /ГЛАВА XI|Hand Lab/i, match: /Hand Lab|Рукопожат|Ядро|Frank/i, url: "img/HandLab/Friendly_Frank_avatar.webp", caption: "Дружелюбный Фрэнк (Hand Lab)." },
+    { era: /ГЛАВА XI|Hand Lab/i, match: /Hand Lab|Рукопожат|Ядро|Frank/i, url: "img/HandLab/Alan_avatar.webp", caption: "Алан (Hand Lab)." },
+    { era: /ГЛАВА XI|Hand Lab/i, match: /Hand Lab|Рукопожат|Ядро|Frank/i, url: "img/HandLab/Boss_Core_avatar.webp", caption: "Ядро-Босс (Hand Lab)." },
+    { era: /ГЛАВА XI|Hand Lab/i, match: /Hand Lab|Рукопожат|Ядро|Frank/i, url: "img/HandLab/Deceptive_Core_avatar.webp", caption: "Обманчивое ядро (Hand Lab)." },
 
     // Общий fallback для G-Man
     { era: /.*/i, match: /G-Man|Джи-Мена?/i, url: "img/GMan/GMan.webp", caption: "Куратор полевых контрактов: Агент G-Man." }
