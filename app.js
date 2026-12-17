@@ -44,7 +44,7 @@
       caption: "Центр развития Aperture Science. Испытательные камеры."
     },
     {
-      match: /Тайна Свода|Аликс Вэнс|Half-Life:\s*Alyx/i,
+      match: /^ГЛАВА VI:|ТАЙНА СВОДА\s*\(/i,
       url: "img/QuarantineZone/QuarantineZone.webp",
       caption: "Карантинная зона Сити-17. Свод."
     },
