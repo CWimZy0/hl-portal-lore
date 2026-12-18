@@ -145,7 +145,7 @@
         <tr><th>Куратор</th><td>Агент G-Man</td></tr>
         <tr><th>Объекты</th><td>Black Mesa, Aperture Science</td></tr>
         <tr><th>Активы</th><td>Г. Фримен, А. Вэнс, Челл, Мел</td></tr>
-        <tr><th>Аномалии</th><td>Альянс, Срыв физики, Пророки</td></tr>
+        <tr><th>Аномалии</th><td>Альянс, Пророки Срыва, Щепки времени, Санитары</td></tr>
       </table>
     `;
     return box;
@@ -181,7 +181,7 @@
     { era: /ГЛАВА V|Пробуждение Мел/i, match: /AEGIS/i, url: "img/AEGIS/AEGIS_СВОРА.jpg", caption: "Защитная система AEGIS." },
 
     // Глава VI (Half-Life: Alyx)
-    { era: /ГЛАВА VI|ТАЙНА СВОДА/i, match: /Аликс/i, url: "img/Alyx Vance/HLA_Alyx01.webp", caption: "Аликс Вэнс в карантинной зоне Сити-17." },
+    { era: /ГЛАВА VI|ТАЙНА (СВОДА|ХРАНИЛИЩА)/i, match: /Аликс/i, url: "img/Alyx Vance/HLA_Alyx01.webp", caption: "Аликс Вэнс в карантинной зоне Сити-17." },
     { era: /ГЛАВА VI|ТАЙНА СВОДА/i, match: /Рассел/i, url: "img/Rassel/Rassel.webp", caption: "Рассел." },
     { era: /ГЛАВА VI|ТАЙНА СВОДА/i, match: /Пёс|Пса/i, url: "img/DOG/DOG_HLA.webp", caption: "Пёс (ранняя конфигурация)." },
     { era: /ГЛАВА VI|ТАЙНА СВОДА/i, match: /Советник/i, url: "img/Advisor/HLA_Advisor.webp", caption: "Советник Альянса." },
@@ -243,10 +243,11 @@
   }
 
   function renderMarkdownDocument(mdText) {
-    // Убираем ASCII-деревья навигации (├─, └─) перед рендерингом
+    // Убираем ASCII-деревья навигации (блоки plain text и строки ├─, └─) перед рендерингом
     const cleanedMd = mdText
+      .replace(/```plain text[\s\S]*?```/gi, "")
       .split(/\r?\n/)
-      .filter((line) => !/^\s*[├└│]─/.test(line) && !/^\s*(1940–1990-е годы|Май 200-х годов|Вторжение|Эпоха безмолвия|Точка невозврата|Спустя 50 000\+ лет)\s*$/.test(line))
+      .filter((line) => !/^\s*[├└│]─/.test(line))
       .join("\n");
     const html = marked.parse(cleanedMd, { gfm: true, breaks: false });
     const temp = document.createElement("div");

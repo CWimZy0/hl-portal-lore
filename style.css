@@ -481,6 +481,24 @@ body {
   clear: both;
 }
 
+.mw-body-content h4 {
+  margin: 18px 0 8px;
+  font-size: 1.02em;
+  font-weight: 700;
+  color: var(--text);
+  border-left: 2px solid var(--border-strong);
+  padding-left: 10px;
+}
+
+.mw-body-content code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+  background: var(--paper-soft);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
 .mw-body-content p {
   margin: 9px 0 12px;
   color: var(--text-soft);
@@ -574,11 +592,11 @@ body {
   cursor: zoom-in;
 }
 
-.mw-article [id],
-.mw-article h1,
-.mw-article h2,
-.mw-article h3,
-.mw-article h4 {
+.mw-body-content [id],
+.mw-body-content h1,
+.mw-body-content h2,
+.mw-body-content h3,
+.mw-body-content h4 {
   scroll-margin-top: 100px;
 }
 
